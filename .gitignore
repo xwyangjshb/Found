@@ -1,0 +1,256 @@
+# ===========================================
+# Android / Gradle
+# ===========================================
+
+# Built application files
+*.apk
+*.ap_
+*.aab
+
+# Files for the ART/Dalvik VM
+*.dex
+
+# Java class files
+*.class
+
+# Generated files
+nul
+bin/
+gen/
+out/
+build/
+.gradle/
+gradle-app.setting
+
+# Gradle files
+.gradle/
+!gradle-wrapper.jar
+local.properties
+
+# Local configuration file (sdk path, etc)
+local.properties
+
+# Log Files
+*.log
+
+# Android Studio
+.idea/
+*.iml
+.DS_Store
+captures/
+.externalNativeBuild
+.cxx
+
+# IntelliJ IDEA
+*.iws
+*.ipr
+out/
+
+# Keystore files
+*.jks
+*.keystore
+
+# Google Services
+google-services.json
+
+# Android Profiler
+*.hprof
+
+# Lint
+lint/outputs/
+lint/tmp/
+
+# Temporary Gradle directories
+temp-gradle/
+temp-gradle-8.2/
+
+# Android SDK (if included)
+android-sdk/
+
+# ===========================================
+# iOS / Xcode
+# ===========================================
+
+# Xcode user-specific files
+*.xcuserstate
+*.xcuserdatad/
+xcuserdata/
+*.xcworkspace/xcuserdata/
+
+# Xcode build files
+DerivedData/
+build/
+*.pbxuser
+!default.pbxuser
+*.mode1v3
+!default.mode1v3
+*.mode2v3
+!default.mode2v3
+*.perspectivev3
+!default.perspectivev3
+
+# Xcode Patch
+*.xccheckout
+*.moved-aside
+*.xcscmblueprint
+*.xcscmblueprint/
+
+# Swift Package Manager
+.swiftpm/
+.build/
+Packages/
+Package.pins
+Package.resolved
+
+# CocoaPods
+Pods/
+Podfile.lock
+
+# Carthage
+Carthage/Build/
+
+# fastlane
+fastlane/report.xml
+fastlane/Preview.html
+fastlane/screenshots/**/*.png
+fastlane/test_output
+fastlane/.env*
+
+# Accio dependency management
+Dependencies/
+.accio/
+
+# iOS Provisioning Profiles
+*.mobileprovision
+*.provisionprofile
+
+# ===========================================
+# IDEs
+# ===========================================
+
+# Visual Studio Code
+.vscode/
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+*.code-workspace
+
+# JetBrains IDEs (Android Studio, IntelliJ IDEA)
+.idea/
+*.iml
+*.iws
+*.ipr
+
+# ===========================================
+# Operating System
+# ===========================================
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+.Spotlight-V100
+.Trashes
+.DocumentRevisions-V100
+.fseventsd
+.VolumeIcon.icns
+.com.apple.timemachine.donotpresent
+.AppleDB
+.AppleDesktop
+Network Trash Folder
+Temporary Items
+.apdisk
+
+# Windows
+Thumbs.db
+Thumbs.db:encryptable
+ehthumbs.db
+ehthumbs_vista.db
+*.stackdump
+[Dd]esktop.ini
+$RECYCLE.BIN/
+*.lnk
+
+# Linux
+*~
+.directory
+.Trash-*
+.nfs*
+
+# ===========================================
+# Database and Media (Local Development)
+# ===========================================
+
+# SQLite databases
+*.db
+*.db-shm
+*.db-wal
+*.sqlite
+*.sqlite3
+
+# Room schema exports (uncomment if you want to version them)
+# app/schemas/
+
+# Local media files (if storing in repo during dev)
+# Uncomment if you don't want to commit test photos/videos
+# *.jpg
+# *.jpeg
+# *.png
+# *.mp4
+# *.mov
+
+# ===========================================
+# Secrets and Credentials
+# ===========================================
+
+# API keys and secrets
+secrets.json
+google-services.json
+GoogleService-Info.plist
+*.env
+.env*
+!.env.example
+
+# Signing configs (be careful with these)
+release.keystore
+release.jks
+keystore.properties
+
+# ===========================================
+# Testing and Coverage
+# ===========================================
+
+# Test results
+test-results/
+androidTest-results/
+*.xml
+
+# Coverage reports
+coverage/
+*.coverage
+*.coveragexml
+jacoco/
+
+# ===========================================
+# Temporary Files
+# ===========================================
+
+*.tmp
+*.temp
+*.swp
+*.swo
+*~
+.*.sw?
+
+# ===========================================
+# Tools and Utilities
+# ===========================================
+
+# Claude Code
+.claude/
+
+# Backup files
+*.bak
+*.backup
